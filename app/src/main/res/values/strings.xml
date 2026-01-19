@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Activities</string>
+    <string name="first">Pierwsza aktywność</string>
+    <string name="second">Druga aktywność</string>
+    <string name="third">Trzecia aktywność</string>
+    <string name="button">Intencja</string>
+</resources>
